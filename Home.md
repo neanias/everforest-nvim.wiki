@@ -45,7 +45,7 @@ This colour scheme is a port of [sainnhe/everforest](https://github.com/sainnhe/
 - [Trouble](https://github.com/folke/trouble.nvim)
 - [Vista.vim](https://github.com/liuchengxu/vista.vim)
 - [WhichKey (nvim)](https://github.com/folke/which-key.nvim)
-- [WhichKey](https://github.com/liuchengxu/vim-which-key)
+- [WhichKey (vim)](https://github.com/liuchengxu/vim-which-key)
 - [YouCompleteMe](https://github.com/ycm-core/YouCompleteMe)
 - [aerial.nvim](https://github.com/stevearc/aerial.nvim)
 - [blamer.nvim](https://github.com/APZelos/blamer.nvim)
